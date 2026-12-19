@@ -1,0 +1,16 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+# Scraping caches: regenerable from the scripts, large on disk
+scripts/data/cache/
+scripts/data/cache-mal/
+scripts/data/raw-anilist.json
+scripts/data/raw-mal-main.json
+
+# Visual QA artifacts
+render-check/
+shot-*.png
+.playwright-mcp/
+render-check-tunnel/
