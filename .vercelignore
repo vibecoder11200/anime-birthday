@@ -1,0 +1,10 @@
+# Scraping caches: regenerable, ~19 MB, never served by the site
+scripts/data/cache/
+scripts/data/cache-mal/
+scripts/data/raw-anilist.json
+scripts/data/raw-mal-main.json
+
+# Local QA artifacts
+render-check/
+render-check-tunnel/
+shot-*.png

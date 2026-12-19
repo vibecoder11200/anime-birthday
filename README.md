@@ -27,6 +27,13 @@ npm run build      # typecheck + static build into dist/
 npm run preview    # serve the build
 ```
 
+## Deploy
+
+The site is static output in `dist/`, so any static host works. For Vercel with the CLI — including the
+Windows-specific pitfalls, the prompt-by-prompt first deploy, verification checklist and rollback —
+see [`docs/deploy-vercel.md`](docs/deploy-vercel.md). `vercel.json` and `.vercelignore` are already in
+the repo, so `vercel --prod` is the whole command.
+
 ## Data pipeline
 
 `src/data/birthdays.json` is generated, not hand-edited. Three scripts rebuild it:
